@@ -1,0 +1,12 @@
+@font-face {
+  font-display: swap;
+  font-family: 'Anton';
+  font-style: normal;
+  font-weight: 400;
+  
+  src: local(''),
+    url('anton-regular.woff2') format('woff2'),
+       url('anton-regular.woff') format('woff'),
+       url('anton-regular.ttf') format('truetype'),
+       url('anton-regular.svg') format('svg')
+}
